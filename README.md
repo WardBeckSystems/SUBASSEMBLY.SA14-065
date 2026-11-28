@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-065. A circuit-board assembly used inside mo
 
 [M612A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M612A.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1983 - M612A - 14-065-02-001 - ASE NOLEH.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/AMPLIFIERS/M612A/1983%20-%20M612A%20-%2014-065-02-001%20-%20ASE%20NOLEH.jpg)
